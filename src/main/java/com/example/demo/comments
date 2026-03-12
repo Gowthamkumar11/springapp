@@ -1,0 +1,29 @@
+docker ps                                       // to display the list of container
+
+docker exec -it postgres-spring-boot            // to run a project <projectName> 
+
+docker compose down -v                          // down the instance <containers>
+
+docker compose up -d                            // up all instance  <containers>
+
+
+docker exec -it postgres-spring-boot bash       // to open the postgres terminal in bash
+
+
+psql -U amigoscode -d gowtham                   // open it based on  -U <username> and -d <tableName>
+
+CREATE DATABASE amigoscode                      // create database    <databaseName> 
+
+\l                                              // to display the list of databases
+
+\c gowtham                                      // to connect with table  <tableName>
+
+\d                                              // to display the list of table
+
+\d software_engineer                            // check the table details
+
+SELECT * FROM software_engineer ;                // display all items in a table
+
+INSERT INTO software_engineer(name,tech_stack) VALUES ('Gowtham','Flutter, Dart, Spring');
+
+INSERT INTO software_engineer(name,tech_stack) VALUES ('Mohan','ReactJs, NodeJs');

@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:latest
+    container_name: postgres-spring-boot
+    ports:
+      - "5332:5432"
+    volumes:
+      - demo_db:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: amigoscode
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: gowtham
+    networks:
+      - db
+    restart: unless-stopped
+
+networks:
+  db:
+    driver: bridge
+
+volumes:
+  demo_db:

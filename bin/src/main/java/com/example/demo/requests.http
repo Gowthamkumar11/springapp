@@ -1,0 +1,51 @@
+
+### GET request to example server
+GET http://localhost:8080
+
+
+### GET request to fetch software engineers
+GET http://localhost:8080/api/v1/software-engineers
+
+
+### GET request to fetch software engineer by id
+GET http://localhost:8080/api/v1/software-engineers/3
+
+
+### DELETE request to delete software engineer by id
+GET http://localhost:8080/api/v1/software-engineers/clear/2       
+
+
+### Get request to delete all software engineers
+GET http://localhost:8080/api/v1/software-engineers/clear
+
+
+
+
+### POST request to modify software engineer by id
+POST http://localhost:8080/api/v1/software-engineers/modify/4
+Content-Type: application/json
+
+{
+  "name": "Aadhi",
+  "techStack":"Spring, Flutter, Dart, Firebase, REST API"
+}
+
+### POST request to submit a new software engineer
+POST http://localhost:8080/api/v1/software-engineers
+Content-Type: application/json
+
+{
+  "name": "Gowtham",
+  "techStack":"Flutter, Dart, Firebase, REST API"
+}
+
+
+
+
+### POST request to example server
+POST http://localhost:8080
+Content-Type: application/json
+
+{
+  "message": "hello"
+}
